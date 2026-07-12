@@ -1,0 +1,9 @@
+lightgbm
+shap
+streamlit
+google-generativeai
+scikit-learn
+pandas
+numpy
+matplotlib
+faker
