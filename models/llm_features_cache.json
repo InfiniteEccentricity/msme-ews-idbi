@@ -1,0 +1,210 @@
+{
+    "BRW_0001": {
+        "parsed": {
+            "liquidity_stress": "high",
+            "operational_stability": "declining",
+            "cash_flow_concern": "yes",
+            "confidence": 0.95
+        }
+    },
+    "BRW_0002": {
+        "parsed": {
+            "liquidity_stress": "high",
+            "operational_stability": "declining",
+            "cash_flow_concern": "yes",
+            "confidence": 0.95
+        }
+    },
+    "BRW_0003": {
+        "parsed": {
+            "liquidity_stress": "low",
+            "operational_stability": "stable",
+            "cash_flow_concern": "no",
+            "confidence": 0.95
+        }
+    },
+    "BRW_0004": {
+        "parsed": {
+            "liquidity_stress": "high",
+            "operational_stability": "declining",
+            "cash_flow_concern": "yes",
+            "confidence": 0.95
+        }
+    },
+    "BRW_0005": {
+        "parsed": {
+            "liquidity_stress": "high",
+            "operational_stability": "declining",
+            "cash_flow_concern": "yes",
+            "confidence": 0.95
+        }
+    },
+    "BRW_0006": {
+        "parsed": {
+            "liquidity_stress": "high",
+            "operational_stability": "declining",
+            "cash_flow_concern": "yes",
+            "confidence": 0.95
+        }
+    },
+    "BRW_0007": {
+        "parsed": {
+            "liquidity_stress": "high",
+            "operational_stability": "declining",
+            "cash_flow_concern": "yes",
+            "confidence": 0.95
+        }
+    },
+    "BRW_0008": {
+        "parsed": {
+            "liquidity_stress": "low",
+            "operational_stability": "stable",
+            "cash_flow_concern": "no",
+            "confidence": 0.95
+        }
+    },
+    "BRW_0009": {
+        "parsed": {
+            "liquidity_stress": "low",
+            "operational_stability": "stable",
+            "cash_flow_concern": "no",
+            "confidence": 0.95
+        }
+    },
+    "BRW_0010": {
+        "parsed": {
+            "liquidity_stress": "low",
+            "operational_stability": "stable",
+            "cash_flow_concern": "no",
+            "confidence": 0.95
+        }
+    },
+    "BRW_0011": {
+        "parsed": {
+            "liquidity_stress": "high",
+            "operational_stability": "declining",
+            "cash_flow_concern": "yes",
+            "confidence": 0.95
+        }
+    },
+    "BRW_0012": {
+        "parsed": {
+            "liquidity_stress": "low",
+            "operational_stability": "stable",
+            "cash_flow_concern": "no",
+            "confidence": 0.95
+        }
+    },
+    "BRW_0013": {
+        "parsed": {
+            "liquidity_stress": "low",
+            "operational_stability": "stable",
+            "cash_flow_concern": "no",
+            "confidence": 0.95
+        }
+    },
+    "BRW_0014": {
+        "parsed": {
+            "liquidity_stress": "low",
+            "operational_stability": "stable",
+            "cash_flow_concern": "no",
+            "confidence": 0.95
+        }
+    },
+    "BRW_0015": {
+        "parsed": {
+            "liquidity_stress": "low",
+            "operational_stability": "stable",
+            "cash_flow_concern": "no",
+            "confidence": 0.95
+        }
+    },
+    "BRW_0016": {
+        "parsed": {
+            "liquidity_stress": "low",
+            "operational_stability": "stable",
+            "cash_flow_concern": "no",
+            "confidence": 0.95
+        }
+    },
+    "BRW_0017": {
+        "parsed": {
+            "liquidity_stress": "low",
+            "operational_stability": "stable",
+            "cash_flow_concern": "no",
+            "confidence": 0.95
+        }
+    },
+    "BRW_0018": {
+        "parsed": {
+            "liquidity_stress": "low",
+            "operational_stability": "stable",
+            "cash_flow_concern": "no",
+            "confidence": 0.95
+        }
+    },
+    "BRW_0019": {
+        "parsed": {
+            "liquidity_stress": "low",
+            "operational_stability": "stable",
+            "cash_flow_concern": "no",
+            "confidence": 0.95
+        }
+    },
+    "BRW_0020": {
+        "parsed": {
+            "liquidity_stress": "high",
+            "operational_stability": "declining",
+            "cash_flow_concern": "yes",
+            "confidence": 0.95
+        }
+    },
+    "BRW_0021": {
+        "parsed": {
+            "liquidity_stress": "low",
+            "operational_stability": "stable",
+            "cash_flow_concern": "no",
+            "confidence": 0.95
+        }
+    },
+    "BRW_0064": {
+        "parsed": {
+            "liquidity_stress": "low",
+            "operational_stability": "stable",
+            "cash_flow_concern": "no",
+            "confidence": 0.95
+        }
+    },
+    "BRW_0071": {
+        "parsed": {
+            "liquidity_stress": "low",
+            "operational_stability": "stable",
+            "cash_flow_concern": "no",
+            "confidence": 0.95
+        }
+    },
+    "BRW_0072": {
+        "parsed": {
+            "liquidity_stress": "low",
+            "operational_stability": "stable",
+            "cash_flow_concern": "no",
+            "confidence": 0.95
+        }
+    },
+    "BRW_0077": {
+        "parsed": {
+            "liquidity_stress": "high",
+            "operational_stability": "declining",
+            "cash_flow_concern": "yes",
+            "confidence": 0.95
+        }
+    },
+    "BRW_0079": {
+        "parsed": {
+            "liquidity_stress": "low",
+            "operational_stability": "stable",
+            "cash_flow_concern": "no",
+            "confidence": 0.95
+        }
+    }
+}
